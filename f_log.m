@@ -1,0 +1,9 @@
+function f=f_log(t,C,i);
+t=t;
+CC=C;
+a=0.0044;
+b=-0.1366;
+log10N_0=3.4867;
+log10N_res=1.7233; 
+kmax=((a).*CC)+(b)
+f=((log10N_0-log10N_res).*exp(-kmax.*t))+log10N_res;
